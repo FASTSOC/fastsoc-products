@@ -1,16 +1,38 @@
-# FastSOC | FS311B
+# FS311B
 
-**USB Type-C PD / PPS Sink Controller · USB-C PD / PPS 受电端协议芯片**
+**USB Type-C PD / PPS sink controller** · FastSOC Microelectronics
 
-[English datasheet · V1.2 (PDF)](FS311B-V1.2-EN.pdf) · [中文规格书 · V1.2 (PDF)](FS311B-V1.2-ZH.pdf)
+[Download English PDF](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-EN.pdf)　 [下载中文规格书](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-ZH.pdf)　 [中文选型](#中文选型)　 [Request samples](mailto:gejing@fastsoc.com?subject=FS311B%20evaluation)
 
-## USB-C PD sink controller
+FS311B negotiates a preset voltage with a compatible USB-C power source at startup. Use it for a dedicated power input where the target stays the same until power is removed.
 
-Set a target voltage with the FUNC pin. At power-up, FS311B negotiates with the USB-C power source over CC1 and CC2. A 300 kΩ resistor from FUNC to GND selects a 9 V request.
+| Target request | Package | VIN operating range | Operating temperature | Quiescent current |
+|---|---|---|---|---|
+| 5–12 V in 1 V steps | SOT23-5 | 3.3–21 V | −40 to +105 °C | < 1.2 mA at 5 V |
 
-**SOT23-5** · VIN 3.3–21 V · Normal operating range
+## Is it right for your design?
 
-| Requested voltage | FUNC → GND |
+| Requirement | Recommendation |
+|---|---|
+| Request 9 V at plug-in without host PD firmware | Use 300 kΩ from FUNC to GND. Confirm source support and startup current. |
+| Run a 12 V load from any charger | Add voltage conversion or inhibit the load when VBUS is unsuitable. |
+| Change the target while powered | Choose a controller with runtime selection. FUNC is sampled at power-up. |
+| Request 15 V or 20 V | Choose another device. The VIN rating is not the request range. |
+
+> [!IMPORTANT]
+> FS311B negotiates voltage. Load current flows through the system power path. Size that path for your load and verify available source current. V1.2 does not specify a universal fallback sequence.
+
+## 9 V application circuit
+
+![FS311B pin connections for a 9 V request with 300 kΩ from FUNC to ground and a 1 µF VIN bypass capacitor](fs311b.svg)
+
+Functional diagram based on Figure 2. See [pin numbering and package dimensions](FS311B-V1.2-EN.pdf) on pages 2 and 6. System protection and load switching are outside this diagram.
+
+## Voltage selection
+
+Disconnect power before changing FUNC. Reconnect to apply the new setting. Check source capabilities first, especially for intermediate voltages such as 8 V.
+
+| Requested voltage · 申请电压 | FUNC → GND |
 |---|---|
 | 5 V | 18 kΩ |
 | 6 V | 39 kΩ |
@@ -21,31 +43,24 @@ Set a target voltage with the FUNC pin. At power-up, FS311B negotiates with the 
 | 11 V | 910 kΩ |
 | 12 V | Open / 悬空 |
 
-> Disconnect power before changing FUNC. The source determines the available voltage and current. FS311B does not convert voltage. Verify VBUS before enabling a sensitive load, especially when the requested profile is missing.
+## First power-up
 
-## USB-C PD 受电端协议芯片
+1. With the load isolated, check VIN bypassing, the FUNC setting and both CC connections.
+2. Capture source capabilities and the request. Measure VBUS before enabling the load.
+3. Check startup and steady-state voltage under load. Repeat with the plug reversed and a source that lacks the target. Confirm the system handles the actual fallback voltage.
 
-通过 FUNC 引脚设置目标电压。FS311B 上电时读取配置，经 CC1 和 CC2 与 USB-C 电源协商。例如，FUNC 对地接 300 kΩ 电阻可申请 9 V。
+**Limits.** VIN 36 V and CC 30 V are absolute maxima. Use Table 3 for normal operation. Figure 2 covers USB-C only.
 
-**SOT23-5** · VIN 3.3–21 V · 正常供电范围
+## 中文选型
 
-| 申请电压 | FUNC → GND |
-|---|---|
-| 5 V | 18 kΩ |
-| 6 V | 39 kΩ |
-| 7 V | 75 kΩ |
-| 8 V | 150 kΩ |
-| 9 V | 300 kΩ |
-| 10 V | 620 kΩ |
-| 11 V | 910 kΩ |
-| 12 V | Open / 悬空 |
+FS311B 适合上电时确定取电目标的 USB-C 受电设备。通过上表选择 FUNC 对地电阻，断电后更改。申请 9 V 时接 300 kΩ，申请 12 V 时悬空。VIN 对地建议接 1 µF 电容。
 
-> 更改 FUNC 配置前请先断电。可用电压和电流取决于电源能力。FS311B 不进行升降压。若电源缺少目标档位，请在开启敏感负载前确认实际 VBUS。
+芯片负责协商，负载电流走系统供电路径。若目标电压缺档，V1.2 未给出完整回退顺序。先测 VBUS，再使能负载。需要恒定输出时请另配稳压电路。VIN 36 V 和 CC 30 V 均为极限值，正常工作条件见表 3。
 
-## Design notes · 设计提示
+## Documents and support
 
-The 36 V VIN and 30 V CC ratings are absolute maximum values. See Table 3 for operating conditions. The requested voltage is subject to source capability. USB Type-A compatibility cannot be inferred from the Type-C application circuit.
+**V1.2 · November 2025**　[English PDF](FS311B-V1.2-EN.pdf) · [中文 PDF](FS311B-V1.2-ZH.pdf) · [FastSOC](https://github.com/FASTSOC)
 
-VIN 36 V 和 CC 30 V 为极限值，正常工作条件见表 3。实际电压取决于电源能力。典型应用图仅展示 Type-C 接法，不能据此推断 Type-A 兼容性。
+**Ordering code** FS311B · SOT23-5 · 3,000 units per reel
 
-**Sales and technical support · 销售与技术支持** — [gejing@fastsoc.com](mailto:gejing@fastsoc.com)
+For samples or a design review, email **[gejing@fastsoc.com](mailto:gejing@fastsoc.com)** with your target voltage, continuous and startup current, source model, acceptable fallback and prototype date.

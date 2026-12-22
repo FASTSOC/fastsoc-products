@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="Arial,sans-serif" font-size="17" fill="#f2f7ff">
+<title>FS311B — 9 V request example, functional connections</title>
+<rect width="900" height="320" rx="16" fill="#102439"/>
+<text x="32" y="40" font-size="22" font-weight="bold">FastSOC   /   FS311B</text><text x="864" y="40" text-anchor="end" fill="#80e7dc">9 V REQUEST   ·   SOT23-5</text>
+<g stroke="#84dfd8" stroke-width="2.5" fill="none">
+<path d="M166 95H851m-12 -7 12 7 -12 7M316 95V146H380M166 189H380M166 231H380M540 166H649V194M649 232V279M540 232H575V279M166 279H708M241 95V128M225 128H257M225 136H257M241 136V279"/>
+<rect x="637" y="194" width="24" height="38"/>
+</g>
+<g fill="#84dfd8"><circle cx="241" cy="95" r="4"/><circle cx="316" cy="95" r="4"/><circle cx="241" cy="279" r="4"/><circle cx="575" cy="279" r="4"/><circle cx="649" cy="279" r="4"/></g>
+<rect x="32" y="70" width="134" height="229" rx="8" fill="#203e58"/>
+<rect x="380" y="122" width="160" height="136" rx="8" fill="#203e58" stroke="#7298b9"/>
+<g text-anchor="end"><text x="151" y="101">VBUS</text><text x="151" y="195">CC1</text><text x="151" y="237">CC2</text><text x="151" y="285">GND</text><text x="522" y="172">FUNC  1</text><text x="522" y="238">GND  2</text></g>
+<text x="47" y="149" font-weight="bold">USB-C</text><text x="397" y="152">3  VIN</text><text x="397" y="195">4  CC1</text><text x="397" y="237">5  CC2</text>
+<text x="258" y="122">1 µF</text><text x="680" y="220">300 kΩ</text><text x="460" y="115" text-anchor="middle" font-weight="bold">FS311B</text><text x="846" y="81" text-anchor="end">VBUS to system power path</text><text x="721" y="285">GND</text></svg>
