@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to request 9 V or 12 V over USB-C PD with FS311B | FastSOC</title><meta name="description" content="Wire the FS311B PD sink, select a FUNC resistor and troubleshoot a lower VBUS. Compare fixed PDO and PPS results on three USB-C chargers."><link rel="canonical" href="https://fastsoc.github.io/fastsoc-products/fs311b-usb-c-pd-sink-guide.html"><meta property="og:title" content="How to request 9 V or 12 V over USB-C PD with FS311B | FastSOC"><meta property="og:description" content="Wire the FS311B PD sink, select a FUNC resistor and troubleshoot a lower VBUS. Compare fixed PDO and PPS results on three USB-C chargers."><meta property="og:type" content="website"><meta property="og:url" content="https://fastsoc.github.io/fastsoc-products/fs311b-usb-c-pd-sink-guide.html">
+<style>body{max-width:800px;margin:32px auto;padding:0 5%;font:17px/1.65 system-ui;color:#152d42}h1,h2{line-height:1.2}h2{margin-top:36px}a{color:#00665b}img{width:100%}td,th{padding:10px;border-bottom:1px solid #cad8df;text-align:left}table{border-collapse:collapse;width:100%;font-size:15px}th{background:#14324b;color:white}aside{background:#e6f6f2;padding:18px}</style>
+<nav><a href="./">FastSOC · FS311B voltage selector</a>　<a href="zh.html">中文选型</a></nav>
+<h1>How to request 9 V or 12 V over USB-C PD with FS311B</h1>
+<p>For a 9 V request, connect a 300 kΩ resistor from FUNC to ground. For 12 V, leave FUNC open. The FS311B USB-C PD sink controller reads this setting at power-up and negotiates with the source without host PD firmware.</p>
+<aside><a href="./?v=9">View the 9 V circuit</a>　 <a href="./?v=12">Check 12 V charger results</a>　 <a href="FS311B-V1.2-EN.pdf">Datasheet PDF</a></aside>
+<h2>Wire the SOT23-5 device</h2>
+<img src="fs311b.svg" alt="FS311B 9 V application circuit with 300 kΩ FUNC resistor and 1 µF VIN bypass capacitor">
+<p>Connect CC1 and CC2 separately to pins 4 and 5. Connect VIN (pin 3) to VBUS and place a 1 µF bypass capacitor between VIN and GND (pin 2). Set FUNC (pin 1) before applying power. Load current flows through the system power path.</p>
+<h2>Why does a 12 V request sometimes give 9 V or 11 V?</h2>
+<p>The charger must offer a suitable fixed voltage or a compatible programmable supply (PPS) range. These FastSOC lab records show three outcomes with FUNC open.</p>
+<table><tr><th>Source</th><th>Recorded profile</th><th>Source capability</th></tr>
+<tr><td>Apple A1695</td><td>Fixed 9 V</td><td>Only 5 V and 9 V listed</td></tr><tr><td>Samsung EP-TA800</td><td>PPS 11 V</td><td>PPS ends at 11 V</td></tr><tr><td>Google G98R1 LPS</td><td>PPS 12 V</td><td>PPS includes 12 V</td></tr></table>
+<p>These are nominal results from record set 2601201816. They do not establish loaded voltage, certification or a universal fallback rule. Check the exact port, since capabilities can differ between ports on one charger.</p>
+<h2>Can I request 8 V instead?</h2>
+<p>Power down and fit 150 kΩ. Check the source’s PPS range. In the OnePlus UM27CN records, C1 reached PPS 8 V and C2 recorded fixed 5 V. <a href="./?v=8#db">Compare 8 V port results</a>.</p>
+<h2>Check VBUS before enabling the load</h2>
+<p>Verify the source profiles, negotiated voltage and available current. Measure startup and steady-state voltage at the load. If a fixed rail is essential, use a suitable converter or keep the load off when VBUS is unsuitable. FS311B does not perform voltage conversion.</p>
+<p><a href="./#ref">All eight resistor settings</a> · <a href="https://github.com/FASTSOC/fastsoc-products">KiCad reference design and technical support</a></p></html>

@@ -8,7 +8,7 @@
 
 [KiCad ZIP ↓](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-KiCad-RevA.zip) · [Schematic PDF](FS311B-9V-Schematic.pdf)
 
-**[Open voltage selector · 在线电压选型与电路图](https://fastsoc.github.io/fastsoc-products/)**
+**[FS311B voltage and resistor selector](https://fastsoc.github.io/fastsoc-products/)** · [中文选型工具](https://fastsoc.github.io/fastsoc-products/zh.html) · [How to request 9 V or 12 V over USB-C PD](https://fastsoc.github.io/fastsoc-products/fs311b-usb-c-pd-sink-guide.html)
 
 [Download English PDF](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-EN.pdf)　 [下载中文规格书](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-ZH.pdf)　 [中文选型](#中文选型)　 [Request samples](mailto:gejing@fastsoc.com?subject=FS311B%20evaluation)
 
