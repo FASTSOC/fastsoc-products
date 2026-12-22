@@ -1,6 +1,12 @@
 # FS311B
 
+> AI-generated KiCad library and reference design. For reference only. Not hardware-validated.
+>
+> KiCad 元件库与参考设计由 AI 生成，仅供参考，未经实板验证。
+
 **USB Type-C PD / PPS sink controller** · FastSOC Microelectronics
+
+[KiCad ZIP ↓](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-KiCad-RevA.zip) · [Schematic PDF](FS311B-9V-Schematic.pdf)
 
 **[Open voltage selector · 在线电压选型与电路图](https://fastsoc.github.io/fastsoc-products/)**
 
@@ -44,6 +50,16 @@ Disconnect power before changing FUNC. Reconnect to apply the new setting. Check
 | 10 V | 620 kΩ |
 | 11 V | 910 kΩ |
 | 12 V | Open / 悬空 |
+
+## KiCad library and evaluation board · Rev A
+
+**[Download KiCad project and libraries ↓](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-KiCad-RevA.zip)** · [Preview schematic](FS311B-9V-Schematic.pdf)
+
+Open `FS311B_9V.kicad_pro` after extracting the entire archive. Includes a symbol, custom SOT23-5 footprint, 24 × 16 mm two-layer PCB, schematic, BOM, bilingual instructions and check reports. Verified in KiCad 10.0.8 with zero ERC, DRC, connectivity or schematic parity violations.
+
+**Bench reference only.** Use an external bare USB-C receptacle breakout without CC pull-downs. J2 monitors raw VBUS. The 300 kΩ setting requests 9 V. The proposed land pattern and board have not been physically validated.
+
+[下载 KiCad 库及参考工程](FS311B-KiCad-RevA.zip) · 需外接不带 CC 下拉的 USB-C 裸母座转接板。J2 仅用于测量。尚未打样，焊盘与实际器件需复核。
 
 ## First power-up
 
