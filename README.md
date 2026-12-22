@@ -18,6 +18,19 @@ FS311B negotiates a preset voltage with a compatible USB-C power source at start
 |---|---|---|---|---|
 | 5–12 V in 1 V steps | SOT23-5 | 3.3–21 V | −40 to +105 °C | < 1.2 mA at 5 V |
 
+## [FS311B application notes](https://fastsoc.github.io/fastsoc-products/fs311b-application-notes.html)
+
+- [Can a USB-C PD charger power a 9 V guitar pedal?](https://fastsoc.github.io/fastsoc-products/fs311b-9v-pedal-power.html)
+- [Designing a 12 V USB-C fan that handles missing PD profiles](https://fastsoc.github.io/fastsoc-products/fs311b-12v-fan-startup.html)
+- [How to get 8 V from USB-C PPS with FS311B](https://fastsoc.github.io/fastsoc-products/fs311b-8v-pps-port-selection.html)
+- [FS311B FUNC resistor values for 5 V through 12 V](https://fastsoc.github.io/fastsoc-products/fs311b-func-resistor-selection.html)
+- [Fixed PDO or PPS? Identify how a USB-C source reached 12 V](https://fastsoc.github.io/fastsoc-products/fs311b-fixed-pdo-vs-pps.html)
+- [Selecting a USB-C power bank for a 10 V input](https://fastsoc.github.io/fastsoc-products/fs311b-power-bank-input.html)
+- [How to test USB-C PD compatibility on multiport chargers](https://fastsoc.github.io/fastsoc-products/fs311b-dual-port-test-plan.html)
+- [11 V USB-C PPS: separate cable drop from negotiation limits](https://fastsoc.github.io/fastsoc-products/fs311b-11v-cable-voltage-drop.html)
+- [Bring up the FS311B KiCad reference board at 9 V](https://fastsoc.github.io/fastsoc-products/fs311b-kicad-bring-up.html)
+- [Qualify a 6 V USB-C input across fixed and PPS chargers](https://fastsoc.github.io/fastsoc-products/fs311b-charger-qualification.html)
+
 ## Is it right for your design?
 
 | Requirement | Recommendation |
