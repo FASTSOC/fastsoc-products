@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FS311B · USB-C PD voltage selector | FastSOC</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#102439;font:16px/1.55 system-ui,sans-serif}main,nav{width:min(1040px,94%);margin:auto}header{background:white;border-bottom:1px solid #dce3ea}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}nav{padding:15px 0}a{color:#096459;text-underline-offset:4px}nav a{font-size:23px;font-weight:850;color:#132e46;text-decoration:none;letter-spacing:-1px}nav a:before{content:"";display:inline-block;width:10px;height:18px;transform:skew(-16deg);background:#e23633;margin-right:9px}button,input{font:inherit;color:inherit;padding:8px 14px;border:1px solid #c8d4de;border-radius:9px;background:white}button{cursor:pointer;font-weight:600}button:hover{border-color:#08796d}button[aria-pressed=true]{background:#08685f;color:white;border-color:#08685f}h1{font-size:clamp(24px,4vw,39px);letter-spacing:-.04em;margin:24px 0 4px;line-height:1.2}p{margin:5px 0 16px}small,footer{color:#486077}section{background:white;padding:clamp(15px,3vw,30px);border-radius:18px;border:1px solid #dce3ea;margin:20px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}input{width:110px;font-size:26px;font-weight:650;padding:3px 12px;margin:6px 6px 0 0}output{display:block;font-size:32px;line-height:1.4;font-weight:750;color:#00675e}.choices{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:20px 0}.choices button{padding:9px 0}.tip{background:#e6f6f2;color:#075a52;padding:12px 16px;border-radius:10px}.drawing{overflow:auto;border-radius:12px;background:#102439}svg{display:block;width:100%;height:auto;min-width:610px}h2{font-size:19px;margin:0}footer{font-size:14px;margin:18px 0 34px}.links{display:flex;gap:18px;flex-wrap:wrap}#error{color:#ac241c}details{margin-top:14px}summary{cursor:pointer} @media(max-width:640px){.choices{grid-template-columns:repeat(4,1fr)}output{font-size:25px}.grid{gap:6px}section{margin:14px 0}small{font-size:13px}.drawing{margin:0 -7px}}
+</style>
+<header><nav><a href="https://github.com/FASTSOC">FastSOC</a><button id="lang">中文</button></nav></header>
+<main><h1>FS311B · <span data-t="Voltage selector|取电电压选型"></span></h1>
+<small data-t="USB-C PD / PPS sink controller　·　SOT23-5　·　5–12 V|USB-C PD / PPS 受电端协议芯片　·　SOT23-5　·　5–12 V"></small>
+<section><div class="grid"><div><label for="v" data-t="Target voltage|目标电压"></label><br><input id="v" type="number" min="5" max="12" step="1" inputmode="decimal" value="9" required> V</div>
+<div><span data-t="FUNC resistor|FUNC 配置电阻"></span><output id="res" for="v" aria-live="polite"></output></div></div>
+<div id="choices" class="choices"></div><div id="error" role="alert"></div>
+<div id="valid"><p id="tip" class="tip"></p>
+<div class="row"><h2 data-t="Application circuit|典型应用电路"></h2><button id="save" data-t="Download SVG ↓|下载电路图 ↓"></button></div>
+<p><small data-t="Pin numbers shown. Scroll sideways on small screens.|图中已标注引脚编号，小屏幕可左右滑动。"></small></p>
+<div class="drawing" tabindex="0">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="Arial,sans-serif" font-size="17" fill="#f2f7ff">
+<title id="caption">FS311B — 9 V request example, functional connections</title>
+<rect width="900" height="320" rx="16" fill="#102439"/>
+<text x="32" y="40" font-size="22" font-weight="bold">FastSOC   /   FS311B</text><text id="request" x="864" y="40" text-anchor="end" fill="#80e7dc">9 V REQUEST   ·   SOT23-5</text>
+<g stroke="#84dfd8" stroke-width="2.5" fill="none">
+<path d="M166 95H851m-12 -7 12 7 -12 7M316 95V146H380M166 189H380M166 231H380M540 232H575V279M166 279H708M241 95V128M225 128H257M225 136H257M241 136V279"/>
+<g id="open"><path d="M540 166H616"/><circle cx="621" cy="166" r="5"/><text id="nc" x="640" y="172" stroke="none" fill="#80e7dc">Open</text></g><g id="branch"><path d="M540 166H649V194M649 232V279"/><circle cx="649" cy="279" r="3" fill="#84dfd8"/><rect x="637" y="194" width="24" height="38"/></g>
+</g>
+<g fill="#84dfd8"><circle cx="241" cy="95" r="4"/><circle cx="316" cy="95" r="4"/><circle cx="241" cy="279" r="4"/><circle cx="575" cy="279" r="4"/></g>
+<rect x="32" y="70" width="134" height="229" rx="8" fill="#203e58"/>
+<rect x="380" y="122" width="160" height="136" rx="8" fill="#203e58" stroke="#7298b9"/>
+<g text-anchor="end"><text x="151" y="101">VBUS</text><text x="151" y="195">CC1</text><text x="151" y="237">CC2</text><text x="151" y="285">GND</text><text x="522" y="172">FUNC  1</text><text x="522" y="238">GND  2</text></g>
+<text x="47" y="149" font-weight="bold">USB-C</text><text x="397" y="152">3  VIN</text><text x="397" y="195">4  CC1</text><text x="397" y="237">5  CC2</text>
+<text x="258" y="122">1 µF</text><text id="value" x="680" y="220">300 kΩ</text><text x="460" y="115" text-anchor="middle" font-weight="bold">FS311B</text><text id="path" x="846" y="81" text-anchor="end">VBUS to system power path</text><text x="721" y="285">GND</text></svg>
+
+</div></div></section>
+<section><h2 data-t="Before connecting the load|接入负载前"></h2><p data-t="Power down before changing FUNC. FS311B requests a voltage at startup. It does not regulate VBUS. Check the source profiles, available current and actual VBUS before enabling your load. No single fallback voltage is guaranteed.|更改 FUNC 配置前请断电。FS311B 上电时申请电压，不负责稳压。请先核实电源档位、可用电流及实际 VBUS，再使能负载。目标档位缺失时，不能假定固定的回退电压。"></p>
+<div class="links"><a href="FS311B-V1.2-EN.pdf">English PDF ↗</a><a href="FS311B-V1.2-ZH.pdf">中文规格书 ↗</a><a href="https://github.com/FASTSOC/fastsoc-products" data-t="Selection guide ↗|选型指南 ↗"></a><a href="mailto:gejing@fastsoc.com?subject=FS311B" data-t="Technical support|技术支持"></a></div></section>
+<footer data-t="FastSOC　/　FS311B V1.2　·　Table 4 &amp; Figure 2　·　System protection and load switching omitted.|FastSOC　/　FS311B V1.2　·　表 4 与图 2　·　图中省略系统保护及负载开关。"></footer></main>
+<script>
+const $=id=>document.getElementById(id),v=$('v'),q=new URLSearchParams(location.search),rs=[18,39,75,150,300,620,910,null];
+let zh=q.has('lang')?q.get('lang')==='zh':navigator.language.startsWith('zh');
+if(q.has('v'))v.value=q.get('v');
+function render(){
+ const t=(e,c)=>zh?c:e,n=v.valueAsNumber,ok=Number.isInteger(n)&&n>=5&&n<=12;
+ document.documentElement.lang=t('en','zh-CN');$('lang').textContent=t('中文','English');
+ document.querySelectorAll('[data-t]').forEach(el=>el.textContent=el.dataset.t.split('|')[+zh]);
+ $('valid').hidden=!ok;$('save').disabled=!ok;v.setAttribute('aria-invalid',String(!ok));
+ $('error').textContent=ok?'':t('Enter a whole voltage from 5 to 12 V.','请输入 5 至 12 之间的整数电压。');
+ Array.from($('choices').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i+5)));
+ $('res').textContent='—';
+ if(!ok)return;
+ const open=n===12,r=open?t('Open','悬空'):rs[n-5]+' kΩ';
+ $('res').textContent=r;
+ $('tip').textContent=open?t('Leave FUNC (pin 1) unconnected. Do not fit a resistor.','FUNC（1 脚）保持悬空，不接电阻。'):t('Connect '+r+' between FUNC (pin 1) and GND (pin 2).','在 FUNC（1 脚）与 GND（2 脚）之间接入 '+r+' 电阻。');
+ $('branch').style.display=open?'none':'inline';$('open').style.display=open?'inline':'none';
+ $('value').textContent=open?'':r;$('nc').textContent=t('Open','悬空');
+ $('request').textContent=n+t(' V REQUEST',' V 申请电压')+'   ·   SOT23-5';
+ $('path').textContent=t('VBUS to system power path','VBUS 至系统供电路径');
+ $('caption').textContent='FS311B · '+n+' V · '+r;
+ if(location.protocol.startsWith('http'))history.replaceState(null,'','?v='+n+'&lang='+t('en','zh'));
+}
+rs.forEach((_,i)=>{let b=document.createElement('button');b.textContent=(i+5)+' V';b.onclick=()=>{v.value=i+5;render()};$('choices').append(b)});
+v.oninput=render;$('lang').onclick=()=>{zh=!zh;render()};
+$('save').onclick=()=>{if($('valid').hidden)return;const a=document.createElement('a');a.download='FS311B-'+v.valueAsNumber+'V.svg';a.href=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(document.querySelector('svg'))],{type:'image/svg+xml'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+render()
+</script></html>

@@ -2,6 +2,8 @@
 
 **USB Type-C PD / PPS sink controller** · FastSOC Microelectronics
 
+**[Open voltage selector · 在线电压选型与电路图](https://fastsoc.github.io/fastsoc-products/)**
+
 [Download English PDF](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-EN.pdf)　 [下载中文规格书](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-ZH.pdf)　 [中文选型](#中文选型)　 [Request samples](mailto:gejing@fastsoc.com?subject=FS311B%20evaluation)
 
 FS311B negotiates a preset voltage with a compatible USB-C power source at startup. Use it for a dedicated power input where the target stays the same until power is removed.
