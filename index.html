@@ -42,7 +42,7 @@
 <section id="ref"><h2 data-t="FS311B FUNC resistor table|FS311B 电压与 FUNC 电阻对照表">FS311B FUNC resistor table</h2><p data-t="Connect FUNC (pin 1) to GND (pin 2) through the selected resistor. Leave pin 1 open for 12 V. Disconnect power before changing the setting.|通过所选电阻将 FUNC（1 脚）接至 GND（2 脚）。申请 12 V 时 1 脚悬空。更改配置前请断电。">Connect FUNC (pin 1) to GND (pin 2) through the selected resistor. Leave pin 1 open for 12 V. Disconnect power before changing the setting.</p><table class="ref"><thead><tr><th data-t="Target voltage|申请电压">Target voltage</th><th data-t="FUNC to GND|FUNC 对地电阻">FUNC to GND</th></tr></thead><tbody><tr><td>5 V</td><td>18 kΩ</td></tr><tr><td>6 V</td><td>39 kΩ</td></tr><tr><td>7 V</td><td>75 kΩ</td></tr><tr><td>8 V</td><td>150 kΩ</td></tr><tr><td>9 V</td><td>300 kΩ</td></tr><tr><td>10 V</td><td>620 kΩ</td></tr><tr><td>11 V</td><td>910 kΩ</td></tr><tr><td>12 V</td><td data-t="Open|悬空">Open</td></tr></tbody></table><a href="FS311B-V1.2-EN.pdf">FS311B datasheet V1.2 (PDF)</a> · <a href="FS311B-V1.2-ZH.pdf">FS311B 中文规格书</a></section><section><h2 data-t="Before connecting the load|接入负载前">Before connecting the load</h2><p data-t="Power down before changing FUNC. FS311B requests a voltage at startup. It does not regulate VBUS. Check the source profiles, available current and actual VBUS before enabling your load. No single fallback voltage is guaranteed.|更改 FUNC 配置前请断电。FS311B 上电时申请电压，不负责稳压。请先核实电源档位、可用电流及实际 VBUS，再使能负载。目标档位缺失时，不能假定固定的回退电压。">Power down before changing FUNC. FS311B requests a voltage at startup. It does not regulate VBUS. Check the source profiles, available current and actual VBUS before enabling your load. No single fallback voltage is guaranteed.</p>
 <p><strong data-t="AI-generated KiCad library and reference design. For reference only. Not hardware-validated.|KiCad 元件库与参考设计由 AI 生成，仅供参考，未经实板验证。">AI-generated KiCad library and reference design. For reference only. Not hardware-validated.</strong></p><div class="links"><a href="FS311B-KiCad-RevA.zip" download data-t="KiCad library + board ↓|KiCad 库与参考板 ↓">KiCad library + board ↓</a><a href="FS311B-9V-Schematic.pdf" data-t="9 V schematic ↗|9 V 原理图 ↗">9 V schematic ↗</a><a href="FS311B-V1.2-EN.pdf">English PDF ↗</a><a href="FS311B-V1.2-ZH.pdf">中文规格书 ↗</a><a href="https://github.com/FASTSOC/fastsoc-products" data-t="Selection guide ↗|选型指南 ↗">Selection guide ↗</a><a href="mailto:gejing@fastsoc.com?subject=FS311B" data-t="Technical support|技术支持">Technical support</a></div></section>
 <footer data-t="FastSOC　/　FS311B V1.2　·　Table 4 &amp; Figure 2　·　System protection and load switching omitted.|FastSOC　/　FS311B V1.2　·　表 4 与图 2　·　图中省略系统保护及负载开关。">FastSOC　/　FS311B V1.2　·　Table 4 &amp; Figure 2　·　System protection and load switching omitted.</footer></main>
-<script>
+<script src="metrics.js"></script><script>
 const $=id=>document.getElementById(id),v=$('v'),q=new URLSearchParams(location.search),rs=[18,39,75,150,300,620,910,null];
 let zh=q.has('lang')?q.get('lang')==='zh':false;
 if(q.has('v'))v.value=q.get('v');
@@ -82,6 +82,7 @@ function render(){
  $('res').textContent='—';
  $('db').hidden=!ok;
  $('rfq').href='mailto:gejing@fastsoc.com?subject='+encodeURIComponent("FS311B international sample request")+'&body='+encodeURIComponent("Hello FastSOC,\r\nPlease quote FS311B (SOT23-5) IC samples.\r\nQuantity (pcs): \r\nDestination country/region and city: \r\nTarget voltage: @V@\r\nApplication and load current: \r\nPlease confirm availability, price, shipping options, freight and lead time.".replace('@V@',ok?n+' V':''));
+ window.fsLinks?.();
  if(!ok)return;
  showPorts();
  const open=n===12,r=open?t('Open','悬空'):rs[n-5]+' kΩ';
@@ -94,7 +95,9 @@ function render(){
  $('caption').textContent='FS311B · '+n+' V · '+r;
  const target=zh?'zh.html':'./';
  $('lang').href=(zh?'./':'zh.html')+'?v='+n;
- if(location.protocol.startsWith('http'))history.replaceState(null,'',target+(n===9?'':'?v='+n)+location.hash);
+ window.fsLinks?.();
+ const addr=target+(n===9?'':'?v='+n)+location.hash;
+ if(location.protocol.startsWith('http'))history.replaceState(null,'',window.fsTagged?.(addr)||addr);
 }
 rs.forEach((_,i)=>{let b=document.createElement('button');b.textContent=(i+5)+' V';b.onclick=()=>{v.value=i+5;render()};$('choices').append(b)});
 v.oninput=render;$('lang').onclick=e=>{if(location.protocol==='file:'){e.preventDefault();zh=!zh;render()}};

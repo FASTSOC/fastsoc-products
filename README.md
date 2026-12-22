@@ -8,7 +8,7 @@
 
 [KiCad ZIP ↓](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-KiCad-RevA.zip) · [Schematic PDF](FS311B-9V-Schematic.pdf)
 
-**[FS311B voltage and resistor selector](https://fastsoc.github.io/fastsoc-products/)** · [中文选型工具](https://fastsoc.github.io/fastsoc-products/zh.html) · [How to request 9 V or 12 V over USB-C PD](https://fastsoc.github.io/fastsoc-products/fs311b-usb-c-pd-sink-guide.html)
+**[FS311B voltage and resistor selector](https://fastsoc.github.io/fastsoc-products/?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)** · [中文选型工具](https://fastsoc.github.io/fastsoc-products/zh.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme) · [How to request 9 V or 12 V over USB-C PD](https://fastsoc.github.io/fastsoc-products/fs311b-usb-c-pd-sink-guide.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
 
 [Download English PDF](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-EN.pdf)　 [下载中文规格书](https://raw.githubusercontent.com/FASTSOC/fastsoc-products/main/FS311B-V1.2-ZH.pdf)　 [中文选型](#中文选型)
 
@@ -16,8 +16,8 @@
 
 | | Taobao · 速芯微样品部 | FastSOC · 原厂邮件 |
 |---|---|---|
-| English | [Buy FS311B on Taobao ↗](https://item.taobao.com/item.htm?id=1003475474871&skuId=6160902002312) | [Request international samples](mailto:gejing@fastsoc.com?subject=FS311B%20international%20sample%20request&body=Hello%20FastSOC%2C%0D%0APlease%20quote%20FS311B%20%28SOT23-5%29%20IC%20samples.%0D%0AQuantity%20%28pcs%29%3A%20%0D%0ADestination%20country/region%20and%20city%3A%20%0D%0ATarget%20voltage%3A%20%0D%0AApplication%20and%20load%20current%3A%20%0D%0APlease%20confirm%20availability%2C%20price%2C%20shipping%20options%2C%20freight%20and%20lead%20time.) |
-| 中文 | [淘宝购买 FS311B ↗](https://item.taobao.com/item.htm?id=1003475474871&skuId=6160902002312) | [海外样品申请](mailto:gejing@fastsoc.com?subject=FS311B%20%E6%B5%B7%E5%A4%96%E6%A0%B7%E5%93%81%E7%94%B3%E8%AF%B7&body=%E9%80%9F%E8%8A%AF%E5%BE%AE%E5%9B%A2%E9%98%9F%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%0D%0A%E6%88%91%E6%83%B3%E7%94%B3%E8%AF%B7%20FS311B%EF%BC%88SOT23-5%EF%BC%89%E8%8A%AF%E7%89%87%E6%A0%B7%E5%93%81%E3%80%82%0D%0A%E6%95%B0%E9%87%8F%EF%BC%88%E9%A2%97%EF%BC%89%EF%BC%9A%0D%0A%E6%94%B6%E8%B4%A7%E5%9B%BD%E5%AE%B6%E6%88%96%E5%9C%B0%E5%8C%BA%E5%8F%8A%E5%9F%8E%E5%B8%82%EF%BC%9A%0D%0A%E7%94%B3%E8%AF%B7%E7%94%B5%E5%8E%8B%EF%BC%9A%0D%0A%E5%BA%94%E7%94%A8%E5%8F%8A%E8%B4%9F%E8%BD%BD%E7%94%B5%E6%B5%81%EF%BC%9A%0D%0A%E8%AF%B7%E7%A1%AE%E8%AE%A4%E5%BA%93%E5%AD%98%E3%80%81%E6%8A%A5%E4%BB%B7%E3%80%81%E9%85%8D%E9%80%81%E6%96%B9%E5%BC%8F%E3%80%81%E8%BF%90%E8%B4%B9%E5%92%8C%E4%BA%A4%E6%9C%9F%E3%80%82) |
+| English | [Buy FS311B on Taobao ↗](https://item.taobao.com/item.htm?id=1003475474871&skuId=6160902002312) | [Request international samples](mailto:gejing@fastsoc.com?subject=FS311B%20international%20sample%20request&body=Hello%20FastSOC%2C%0D%0APlease%20quote%20FS311B%20%28SOT23-5%29%20IC%20samples.%0D%0AQuantity%20%28pcs%29%3A%20%0D%0ADestination%20country/region%20and%20city%3A%20%0D%0ATarget%20voltage%3A%20%0D%0AApplication%20and%20load%20current%3A%20%0D%0APlease%20confirm%20availability%2C%20price%2C%20shipping%20options%2C%20freight%20and%20lead%20time.%0D%0A%5BFS311B%20%2F%20github%20%2F%20readme%5D) |
+| 中文 | [淘宝购买 FS311B ↗](https://item.taobao.com/item.htm?id=1003475474871&skuId=6160902002312) | [海外样品申请](mailto:gejing@fastsoc.com?subject=FS311B%20%E6%B5%B7%E5%A4%96%E6%A0%B7%E5%93%81%E7%94%B3%E8%AF%B7&body=%E9%80%9F%E8%8A%AF%E5%BE%AE%E5%9B%A2%E9%98%9F%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%0D%0A%E6%88%91%E6%83%B3%E7%94%B3%E8%AF%B7%20FS311B%EF%BC%88SOT23-5%EF%BC%89%E8%8A%AF%E7%89%87%E6%A0%B7%E5%93%81%E3%80%82%0D%0A%E6%95%B0%E9%87%8F%EF%BC%88%E9%A2%97%EF%BC%89%EF%BC%9A%0D%0A%E6%94%B6%E8%B4%A7%E5%9B%BD%E5%AE%B6%E6%88%96%E5%9C%B0%E5%8C%BA%E5%8F%8A%E5%9F%8E%E5%B8%82%EF%BC%9A%0D%0A%E7%94%B3%E8%AF%B7%E7%94%B5%E5%8E%8B%EF%BC%9A%0D%0A%E5%BA%94%E7%94%A8%E5%8F%8A%E8%B4%9F%E8%BD%BD%E7%94%B5%E6%B5%81%EF%BC%9A%0D%0A%E8%AF%B7%E7%A1%AE%E8%AE%A4%E5%BA%93%E5%AD%98%E3%80%81%E6%8A%A5%E4%BB%B7%E3%80%81%E9%85%8D%E9%80%81%E6%96%B9%E5%BC%8F%E3%80%81%E8%BF%90%E8%B4%B9%E5%92%8C%E4%BA%A4%E6%9C%9F%E3%80%82%0D%0A%5BFS311B%20%2F%20github%20%2F%20readme%5D) |
 
 Check that FS311B and SOT23-5 are selected before paying. Taobao may require sign-in. Direct shipping, fees and delivery times depend on the destination and must be confirmed at checkout. If direct shipping is unavailable, you can use a mainland China forwarding address. First confirm that the forwarder accepts ICs and serves your destination. Forwarding fees, duties and taxes may apply separately.
 
@@ -31,18 +31,18 @@ FS311B negotiates a preset voltage with a compatible USB-C power source at start
 |---|---|---|---|---|
 | 5–12 V in 1 V steps | SOT23-5 | 3.3–21 V | −40 to +105 °C | < 1.2 mA at 5 V |
 
-## [FS311B application notes](https://fastsoc.github.io/fastsoc-products/fs311b-application-notes.html)
+## [FS311B application notes](https://fastsoc.github.io/fastsoc-products/fs311b-application-notes.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
 
-- [Can a USB-C PD charger power a 9 V guitar pedal?](https://fastsoc.github.io/fastsoc-products/fs311b-9v-pedal-power.html)
-- [Designing a 12 V USB-C fan that handles missing PD profiles](https://fastsoc.github.io/fastsoc-products/fs311b-12v-fan-startup.html)
-- [How to get 8 V from USB-C PPS with FS311B](https://fastsoc.github.io/fastsoc-products/fs311b-8v-pps-port-selection.html)
-- [FS311B FUNC resistor values for 5 V through 12 V](https://fastsoc.github.io/fastsoc-products/fs311b-func-resistor-selection.html)
-- [Fixed PDO or PPS? Identify how a USB-C source reached 12 V](https://fastsoc.github.io/fastsoc-products/fs311b-fixed-pdo-vs-pps.html)
-- [Selecting a USB-C power bank for a 10 V input](https://fastsoc.github.io/fastsoc-products/fs311b-power-bank-input.html)
-- [How to test USB-C PD compatibility on multiport chargers](https://fastsoc.github.io/fastsoc-products/fs311b-dual-port-test-plan.html)
-- [11 V USB-C PPS: separate cable drop from negotiation limits](https://fastsoc.github.io/fastsoc-products/fs311b-11v-cable-voltage-drop.html)
-- [Bring up the FS311B KiCad reference board at 9 V](https://fastsoc.github.io/fastsoc-products/fs311b-kicad-bring-up.html)
-- [Qualify a 6 V USB-C input across fixed and PPS chargers](https://fastsoc.github.io/fastsoc-products/fs311b-charger-qualification.html)
+- [Can a USB-C PD charger power a 9 V guitar pedal?](https://fastsoc.github.io/fastsoc-products/fs311b-9v-pedal-power.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [Designing a 12 V USB-C fan that handles missing PD profiles](https://fastsoc.github.io/fastsoc-products/fs311b-12v-fan-startup.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [How to get 8 V from USB-C PPS with FS311B](https://fastsoc.github.io/fastsoc-products/fs311b-8v-pps-port-selection.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [FS311B FUNC resistor values for 5 V through 12 V](https://fastsoc.github.io/fastsoc-products/fs311b-func-resistor-selection.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [Fixed PDO or PPS? Identify how a USB-C source reached 12 V](https://fastsoc.github.io/fastsoc-products/fs311b-fixed-pdo-vs-pps.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [Selecting a USB-C power bank for a 10 V input](https://fastsoc.github.io/fastsoc-products/fs311b-power-bank-input.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [How to test USB-C PD compatibility on multiport chargers](https://fastsoc.github.io/fastsoc-products/fs311b-dual-port-test-plan.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [11 V USB-C PPS: separate cable drop from negotiation limits](https://fastsoc.github.io/fastsoc-products/fs311b-11v-cable-voltage-drop.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [Bring up the FS311B KiCad reference board at 9 V](https://fastsoc.github.io/fastsoc-products/fs311b-kicad-bring-up.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
+- [Qualify a 6 V USB-C input across fixed and PPS chargers](https://fastsoc.github.io/fastsoc-products/fs311b-charger-qualification.html?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme)
 
 ## Is it right for your design?
 
