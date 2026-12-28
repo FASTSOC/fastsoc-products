@@ -8,6 +8,14 @@ Choose a 5 A cable marker by power, supply and package. FS611 targets 100 W. FS6
 
 按实际线缆功率、供电方式和封装选型。FS611 面向 100 W，FS612 L 最高 140 W，部分配置可能表显 240 W。240 W 方案请选 FS612 H，按型号配置供电网络，禁止 48 V 直接接入 1 脚。
 
+### FS612AH · Phone charging observations / 手机充电兼容性记录
+
+[Search 10 observations](https://fastsoc.github.io/fastsoc-products/emarker.html?power=240&part=FS612AH&utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme#compat) · [中文查询](https://fastsoc.github.io/fastsoc-products/emarker-zh.html?power=240&part=FS612AH&utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme#compat) · [English PDF](FS612AH-Compatibility-EN.pdf) · [中文 PDF](FS612AH-Compatibility-ZH.pdf) · [CSV](FS612AH-Compatibility-EN.csv)
+
+FS612AH only. Recorded voltage and current are snapshots. Phone badges and charger ratings do not establish sustained power or 240 W EPR operation.
+
+仅限 FS612AH。电压、电流为记录时读数，手机显示和充电器标称功率均不能证明持续功率或 240 W EPR 能力。
+
 ### KiCad · FS611 / FS612
 
 > AI-generated KiCad library and reference designs. For reference only. Not hardware-validated.

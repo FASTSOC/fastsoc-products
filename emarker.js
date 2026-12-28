@@ -3,6 +3,31 @@ const rows=[{"m": "FS611", "pkg": "SOT23", "p": [100], "pins": ["VBUS / VCONN", 
 const q=new URLSearchParams(location.search),controls=['power','supply','pkg']
 let selected=q.get('part')
 for(const k of controls)if([...$(k).options].some(o=>o.value===q.get(k)))$(k).value=q.get(k)
+const records=[...document.querySelectorAll('#records tbody tr')]
+const normalize=x=>x.toLowerCase().replace(/[\s-]/g,'')
+function filterDb(){
+ let count=0
+ for(const row of records){
+  row.hidden=!!(($('charger').value&&row.dataset.group!==$('charger').value)||!normalize(row.dataset.search).includes(normalize($('device').value)))
+  if(!row.hidden)count++
+ }
+ $('records').hidden=!count
+ $('dbcount').textContent=count?t(count+' of 10 observations · Approximate W = V × A','显示 '+count+' / 10 条 · 约功率 = 电压 × 电流'):t('No matching rows. Clear filters to see all observations.','无匹配记录，请清空筛选查看全部。')
+}
+$('device').oninput=filterDb
+$('charger').onchange=filterDb
+$('clearDb').onclick=()=>{$('charger').value=$('device').value='';filterDb()}
+function coverage(){
+ const match=selected==='FS612AH'
+ $('coverage').textContent=match?t('FS612AH only · The 240 W cable rating was not tested here.','仅对应 FS612AH · 本组测试未验证 240 W 线缆能力。'):selected?selected+t(' has no published phone observations. The reports below cover FS612AH only.',' 暂无可公开的手机实测记录。下方报告仅适用于 FS612AH。'):t('No matching design. Only FS612AH has published observations.','当前无匹配方案。仅 FS612AH 有可公开记录。')
+ $('observations').hidden=!match
+ $('showAH').hidden=match
+ $('showAH').href=window.fsTagged?.(location.pathname+'?power=240&part=FS612AH#compat')||'?power=240&part=FS612AH#compat'
+ $('lang').href=$('lang').href.split('#')[0]+(location.hash==='#compat'?'#compat':'')
+ if(match)filterDb()
+}
+window.addEventListener('hashchange',coverage)
+
 function display(track=false){
  const p=+$('power').value,s=$('supply').value,pkg=$('pkg').value
  const list=rows.filter(d=>d.p.includes(p)&&(pkg==='all'||pkg===d.pkg)&&(s==='VBUS'||d.dual))
@@ -16,7 +41,8 @@ function display(track=false){
  $('lang').href=link(zh?'emarker.html':'emarker-zh.html')
  $('result').hidden=!d;$('empty').hidden=!!d
  $('tabs').replaceChildren()
- for(const row of document.querySelectorAll('tbody tr'))row.classList.toggle('active',row.cells[0].textContent===selected)
+ for(const row of document.querySelectorAll('tbody tr:not([data-group])'))row.classList.toggle('active',row.cells[0].textContent===selected)
+ coverage()
  if(!d){$('rfq').removeAttribute('href');$('diagram').removeAttribute('src');return}
  for(const x of list){
   let b=document.createElement('button');b.textContent=x.m;b.setAttribute('aria-pressed',x===d)
