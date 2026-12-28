@@ -8,6 +8,18 @@ Choose a 5 A cable marker by power, supply and package. FS611 targets 100 W. FS6
 
 按实际线缆功率、供电方式和封装选型。FS611 面向 100 W，FS612 L 最高 140 W，部分配置可能表显 240 W。240 W 方案请选 FS612 H，按型号配置供电网络，禁止 48 V 直接接入 1 脚。
 
+### KiCad · FS611 / FS612
+
+> AI-generated KiCad library and reference designs. For reference only. Not hardware-validated.
+>
+> KiCad 元件库与参考设计由 AI 生成，仅供参考，未经实板验证。
+
+[KiCad Rev A · 18 projects / 18 个工程](FastSOC-eMarker-KiCad-RevA.zip) · [14 application circuits / 规格书应用图集](FastSOC-eMarker-Applications.pdf)
+
+Marker taps only. Keep load current off the board. Use one VBUS board or two VCONN boards per cable. Extract the complete ZIP before opening a project in KiCad 10.0.8.
+
+评估板只连接标识芯片支路，不得承载线缆负载电流。每条线使用一块 VBUS 板或两块 VCONN 板。请完整解压后使用。
+
 | Part 型号 | Cable 线缆 | Package 封装 | Supply 供电 | PDF |
 |---|---|---|---|---|
 | FS611 | 100 W | SOT23 | VBUS / VCONN | [EN](FS611-EN.pdf) · [中文](FS611-ZH.pdf) |

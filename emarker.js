@@ -31,6 +31,7 @@ function display(track=false){
  $('warning').textContent=p===140?t('A reader may show 240 W. The actual limit is 28 V, 5 A (140 W).','可能表显 240 W，实际应用上限为 28 V、5 A（140 W）。'):p===240?t('Never connect 48 V directly to pin 1. Keep the supply resistor out of the load path.','严禁将 48 V 直接接到 1 脚。供电支路电阻不得串入负载通路。'):t('20 V, 5 A maximum for this configuration. Power down before changes.','本配置上限为 20 V、5 A。请断电后调整配置。')
  $('diagram').src=$('zoom').href=m+'-'+s+'.png';$('diagram').alt=m+' '+s+t(' application circuit',' 应用电路')
  $('pdf').href=m+'-'+t('EN','ZH')+'.pdf';$('pdf').textContent=m+t(' datasheet ↓',' 规格书 ↓')
+ $('sch').href=m+'_'+s+'_'+p+'W.pdf'
  $('perma').href=here
  const body=m+' / '+p+' W / '+s+' / '+d.pkg+t('\r\nQuantity:\r\nDestination:\r\nApplication:','\r\n数量：\r\n目的地：\r\n应用：')
  $('rfq').href='mailto:gejing@fastsoc.com?subject='+encodeURIComponent(m+t(' sample request',' 样品申请'))+'&body='+encodeURIComponent(body)

@@ -97,7 +97,7 @@
   let name=({rfq:'sample_email_click',buy:'taobao_click',save:'circuit_download',lang:'language_switch'})[a.id]
   if(a.closest('#choices'))name='select_voltage'
   if(a.href&&/\.pdf$/i.test(a.href))name='pdf_click'
-  if(a.href&&/\.zip$/i.test(a.href))name=product==='eMarker'?'emarker_zip_click':'kicad_click'
+  if(a.href&&/\.zip$/i.test(a.href))name=a.href.includes('KiCad')?'kicad_click':product==='eMarker'?'emarker_zip_click':'kicad_click'
   if(a.hash==='#samples')name='sample_section_click'
   if(name)event(name)
  })
