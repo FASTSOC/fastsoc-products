@@ -1,4 +1,28 @@
-# FS311B
+# FastSOC | USB-C products · USB-C 产品
+
+[FS311B PD sink selector · 诱骗芯片选型](https://fastsoc.github.io/fastsoc-products/?utm_source=github&utm_medium=referral&utm_campaign=fs311b&utm_content=readme) · [USB-C eMarker selector](https://fastsoc.github.io/fastsoc-products/emarker.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme) · [线缆标识芯片选型](https://fastsoc.github.io/fastsoc-products/emarker-zh.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+
+## FS611 / FS612 · USB-C cable eMarkers
+
+Choose a 5 A cable marker by power, supply and package. FS611 targets 100 W. FS612 L supports up to 140 W even when a reader shows 240 W. Use FS612 H for 240 W designs and follow the model-specific supply circuit. Never connect 48 V directly to pin 1.
+
+按实际线缆功率、供电方式和封装选型。FS611 面向 100 W，FS612 L 最高 140 W，部分配置可能表显 240 W。240 W 方案请选 FS612 H，按型号配置供电网络，禁止 48 V 直接接入 1 脚。
+
+| Part 型号 | Cable 线缆 | Package 封装 | Supply 供电 | PDF |
+|---|---|---|---|---|
+| FS611 | 100 W | SOT23 | VBUS / VCONN | [EN](FS611-EN.pdf) · [中文](FS611-ZH.pdf) |
+| FS612AL | 140 W | SOT23 | VBUS / VCONN | [EN](FS612AL-EN.pdf) · [中文](FS612AL-ZH.pdf) |
+| FS612AH | 240 W | SOT23 | VBUS / VCONN | [EN](FS612AH-EN.pdf) · [中文](FS612AH-ZH.pdf) |
+| FS612BL | 100 W / 140 W | SOT23-5 | VBUS / VCONN | [EN](FS612BL-EN.pdf) · [中文](FS612BL-ZH.pdf) |
+| FS612BH | 240 W | SOT23-5 | VBUS / VCONN | [EN](FS612BH-EN.pdf) · [中文](FS612BH-ZH.pdf) |
+| FS612CL | 100 W / 140 W | SOT143 | VBUS | [EN](FS612CL-EN.pdf) · [中文](FS612CL-ZH.pdf) |
+| FS612CH | 240 W | SOT143 | VBUS | [EN](FS612CH-EN.pdf) · [中文](FS612CH-ZH.pdf) |
+| FS612DL | 100 W / 140 W | DFN 1×1-4 | VBUS | [EN](FS612DL-EN.pdf) · [中文](FS612DL-ZH.pdf) |
+| FS612DH | 240 W | DFN 1×1-4 | VBUS | [EN](FS612DH-EN.pdf) · [中文](FS612DH-ZH.pdf) |
+
+[All datasheets · 双语规格书合集](FastSOC-eMarker-Datasheets.zip) · [Samples · 样品申请](mailto:gejing@fastsoc.com?subject=FastSOC%20eMarker%20samples&body=Part%20%2F%20quantity%20%2F%20destination%3A%20%0D%0A%5BeMarker%20%2F%20github%20%2F%20readme%5D)
+
+## FS311B
 
 > AI-generated KiCad library and reference design. For reference only. Not hardware-validated.
 >
