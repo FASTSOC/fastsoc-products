@@ -8,6 +8,19 @@ Choose a 5 A cable marker by power, supply and package. FS611 targets 100 W. FS6
 
 按实际线缆功率、供电方式和封装选型。FS611 面向 100 W，FS612 L 最高 140 W，部分配置可能表显 240 W。240 W 方案请选 FS612 H，按型号配置供电网络，禁止 48 V 直接接入 1 脚。
 
+### [FS611 / FS612 application notes · 10 篇英文应用指南](https://fastsoc.github.io/fastsoc-products/emarker-application-notes.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+
+- [FS611 or FS612BL for a 100 W USB-C cable?](https://fastsoc.github.io/fastsoc-products/fs611-100w-usb-c-cable.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [Why a 140 W FS612AL cable can show 240 W](https://fastsoc.github.io/fastsoc-products/fs612al-140w-240w-emarker-reader.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [FS612 FUNC resistor settings for 100 W and 140 W](https://fastsoc.github.io/fastsoc-products/fs612-func-resistor-settings.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [FS612AH and FS612BH supply circuits for 240 W cables](https://fastsoc.github.io/fastsoc-products/fs612ah-240w-vbus-supply.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [One VBUS marker or two VCONN markers for USB-C?](https://fastsoc.github.io/fastsoc-products/fs611-fs612-vbus-vconn.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [Moving from FS612CL to FS612DL in a USB-C plug](https://fastsoc.github.io/fastsoc-products/fs612-sot143-dfn-pinout.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [Why a phone can show 100W MAX while drawing 28.3 W](https://fastsoc.github.io/fastsoc-products/fs612ah-phone-fast-charging-watts.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [Estimating USB-C cable loss at 4.7 A with FS612AH](https://fastsoc.github.io/fastsoc-products/fs612ah-usb-c-cable-voltage-drop.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [How to document an iPhone USB-C charging test with FS612AH](https://fastsoc.github.io/fastsoc-products/fs612ah-iphone-usb-c-charging-test.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+- [How to qualify an FS611 or FS612 cable using a test matrix](https://fastsoc.github.io/fastsoc-products/fs611-fs612-cable-validation-matrix.html?utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme)
+
 ### FS612AH · Phone charging observations / 手机充电兼容性记录
 
 [Search 10 observations](https://fastsoc.github.io/fastsoc-products/emarker.html?power=240&part=FS612AH&utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme#compat) · [中文查询](https://fastsoc.github.io/fastsoc-products/emarker-zh.html?power=240&part=FS612AH&utm_source=github&utm_medium=referral&utm_campaign=emarker&utm_content=readme#compat) · [English PDF](FS612AH-Compatibility-EN.pdf) · [中文 PDF](FS612AH-Compatibility-ZH.pdf) · [CSV](FS612AH-Compatibility-EN.csv)

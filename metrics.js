@@ -1,6 +1,6 @@
 (()=>{
  const id='G-4GYPGHBYRJ',key='fastsoc.metrics.v1',get=x=>document.getElementById(x)
- const product=get('power')?'eMarker':'FS311B'
+ const product=(get('power')||document.body.dataset.family==='emarker')?'eMarker':'FS311B'
  const q=new URLSearchParams(location.search),tags=new URLSearchParams()
  const sources='reddit linkedin youtube github hackaday hackster eevblog element14 google bing facebook x twitter instagram newsletter email discord direct referral'.split(' ')
  const choices={source:sources, medium:'organic_social social video referral organic email cpc paid_social'.split(' '), campaign:['emarker','fs611','fs612','fs311b','fs311b_ports','fs311b_launch','fs311b_samples'],content:['readme','profile','article','selector','dual_port','pps','fan',...'5 6 7 8 9 10 11 12'.split(' ').map(x=>x+'v')]}
